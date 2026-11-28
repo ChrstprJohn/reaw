@@ -1,0 +1,4 @@
+interface:
+  display_name: "Recreate Reference"
+  short_description: "Recreate websites from links with browser verification"
+  default_prompt: "Use $recreate-reference to recreate this reference website: [URL]. Match its layout, interactions, and responsive behavior, and keep desktop components proportional when zooming out."
